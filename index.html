@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>БЛИК — магазин бытовой химии в Краснодаре</title>
+<meta name="description" content="БЛИК — магазин бытовой химии на Красной, 154. 1 240 позиций, профи-концентраты, доставка по Краснодару за два часа.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Onest:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.reveal,.anim{opacity:1;transform:none;filter:none}</style></noscript>
+</head>
+<body>
+
+<!-- прогресс прокрутки: тонкая плёнка по верхнему краю -->
+<div class="scrollfilm" aria-hidden="true"><i></i></div>
+
+<!-- мягкое свечение за курсором, только в тёмной части -->
+<div class="pointerglow" aria-hidden="true"></div>
+
+<a class="skip" href="#katalog">Перейти к каталогу</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner glass">
+    <a class="brand" href="#top">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26">
+          <defs>
+            <linearGradient id="gDrop" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6FF3C4"/><stop offset="35%" stop-color="#45C8FF"/>
+              <stop offset="68%" stop-color="#A98CFF"/><stop offset="100%" stop-color="#FF7FC4"/>
+            </linearGradient>
+          </defs>
+          <path d="M16 2.5c5.4 6.6 9 11.2 9 15.4A9 9 0 0 1 7 17.9C7 13.7 10.6 9.1 16 2.5Z" fill="url(#gDrop)"/>
+          <ellipse cx="12.6" cy="17.5" rx="2.2" ry="3.1" fill="#fff" opacity=".75" transform="rotate(-18 12.6 17.5)"/>
+        </svg>
+      </span>
+      <span class="brand__name">БЛИК</span>
+      <span class="brand__sub mono">бытовая химия</span>
+    </a>
+    <nav class="nav__links" aria-label="Разделы">
+      <a href="#katalog">Полки</a>
+      <a href="#proba">До и после</a>
+      <a href="#vitrina">Витрина</a>
+      <a href="#ph">Шкала pH</a>
+      <a href="#magazin">Магазин</a>
+    </nav>
+    <a class="btn btn--film nav__cta" href="#magazin">Собрать заказ</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mobilemenu" aria-label="Меню">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="mobilemenu glass" id="mobilemenu" hidden>
+    <a href="#katalog">Полки</a>
+    <a href="#proba">До и после</a>
+    <a href="#vitrina">Витрина</a>
+    <a href="#ph">Шкала pH</a>
+    <a href="#magazin">Магазин</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ══════════ ЭКРАН 1 · мокрая плёнка ══════════ -->
+<section class="hero band band--ink">
+  <div class="hero__film" aria-hidden="true">
+    <img src="images/film.jpg" alt="" loading="eager" decoding="async">
+  </div>
+  <div class="hero__vignette" aria-hidden="true"></div>
+
+  <div class="bubbles" aria-hidden="true">
+    <span class="bub" style="--x:8%;  --s:120px; --d:26s; --dl:-4s"></span>
+    <span class="bub" style="--x:23%; --s:64px;  --d:19s; --dl:-11s"></span>
+    <span class="bub" style="--x:71%; --s:150px; --d:31s; --dl:-2s"></span>
+    <span class="bub" style="--x:88%; --s:82px;  --d:23s; --dl:-15s"></span>
+    <span class="bub" style="--x:52%; --s:46px;  --d:17s; --dl:-8s"></span>
+  </div>
+
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow mono anim" data-anim="1">Магазин бытовой химии · Краснодар · с 2014</p>
+      <h1 class="hero__h1">
+        <span class="anim" data-anim="2">Чисто</span>
+        <span class="anim" data-anim="3">до <em class="film-text">блика</em></span>
+      </h1>
+      <p class="hero__lead anim" data-anim="4">
+        1 240 позиций на полке — от геля для посуды до концентрата 1:200.
+        Приходите с пятном, уходите со средством, которое его берёт.
+      </p>
+      <div class="hero__cta anim" data-anim="5">
+        <a class="btn btn--film" href="#katalog">Смотреть полки</a>
+        <a class="btn btn--ghost" href="#magazin">Красная, 154 →</a>
+      </div>
+    </div>
+
+    <div class="hero__shot anim" data-anim="4">
+      <figure class="shot glass">
+        <img src="images/bottles.jpg" alt="Ряд ярких пластиковых флаконов бытовой химии на светлом фоне" loading="eager">
+        <figcaption class="mono">Витрина отдела «Стирка» · 96 позиций</figcaption>
+      </figure>
+      <div class="shot__halo" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <ul class="facts wrap anim" data-anim="6">
+    <li><b class="count" data-to="1240">0</b><span>позиций на полке</span></li>
+    <li><b class="count" data-to="2" data-suffix=" ч">0</b><span>доставка по городу</span></li>
+    <li><b>1:200</b><span>профи-концентраты</span></li>
+    <li><b class="count" data-to="11">0</b><span>лет на Красной, 154</span></li>
+  </ul>
+</section>
+
+<!-- ══════════ ЭКРАН 2 · полки ══════════ -->
+<section class="band band--deep" id="katalog">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow mono">Полки · 6 отделов</p>
+      <h2 class="h2">Шесть отделов,<br>один чек</h2>
+      <p class="head__note">Разложено по типу грязи, а не по алфавиту бренда. Спросите у продавца — доведут до нужной полки за двадцать секунд.</p>
+    </header>
+
+    <div class="bento">
+      <a class="cell cell--wide reveal" href="#magazin" style="--i:0">
+        <img src="images/sink.jpg" alt="Распыление чистящего средства на кухонную мойку">
+        <div class="cell__body">
+          <span class="mono cell__tag">28 позиций</span>
+          <h3>Кухня</h3>
+          <p>Жир, нагар, запах в холодильнике</p>
+        </div>
+      </a>
+      <a class="cell reveal" href="#magazin" style="--i:1">
+        <img src="images/pink.jpg" alt="Набор розовых флаконов и щёток для ванной">
+        <div class="cell__body">
+          <span class="mono cell__tag">41 позиция</span>
+          <h3>Ванная и туалет</h3>
+          <p>Известь, ржавчина, плесень в швах</p>
+        </div>
+      </a>
+      <a class="cell reveal" href="#magazin" style="--i:2">
+        <img src="images/bubble.jpg" alt="Крупный мыльный пузырь с радужной плёнкой">
+        <div class="cell__body">
+          <span class="mono cell__tag">96 позиций</span>
+          <h3>Стирка</h3>
+          <p>Гели, капсулы, пятновыводители</p>
+        </div>
+      </a>
+      <a class="cell reveal" href="#magazin" style="--i:3">
+        <img src="images/gloves.jpg" alt="Руки в жёлтых перчатках с губкой и спреем">
+        <div class="cell__body">
+          <span class="mono cell__tag">33 позиции</span>
+          <h3>Полы и поверхности</h3>
+          <p>Ламинат, плитка, стекло без разводов</p>
+        </div>
+      </a>
+      <a class="cell reveal" href="#magazin" style="--i:4">
+        <img src="images/eco.jpg" alt="Стеклянный пульверизатор и мятные перчатки на полке">
+        <div class="cell__body">
+          <span class="mono cell__tag">24 позиции</span>
+          <h3>Эко-линейка</h3>
+          <p>Без хлора, фосфатов и отдушки</p>
+        </div>
+      </a>
+      <a class="cell cell--wide reveal" href="#magazin" style="--i:5">
+        <img src="images/shelf.jpg" alt="Белые флаконы универсального средства на стеллаже">
+        <div class="cell__body">
+          <span class="mono cell__tag">18 позиций</span>
+          <h3>Профи-объёмы</h3>
+          <p>Канистры 5 л и концентраты для клининга</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ЭКРАН 3 · подпись страницы: проведите ══════════ -->
+<section class="band band--tide" id="proba">
+  <div class="wrap">
+    <header class="head head--center reveal">
+      <p class="eyebrow mono">Проведите по фото</p>
+      <h2 class="h2">Разница видна<br>без описаний</h2>
+      <p class="head__note">Слева — столешница после недели без ухода. Справа — она же через сорок секунд работы спрея «Актив». Потяните ручку или нажмите стрелки на клавиатуре.</p>
+    </header>
+
+    <div class="compare reveal" id="compare">
+      <div class="compare__frame">
+        <img class="compare__img" src="images/wipe.jpg" alt="Столешница в ванной до уборки">
+        <div class="compare__after" id="compareAfter">
+          <img class="compare__img" src="images/wipe.jpg" alt="Та же столешница после уборки спреем">
+        </div>
+        <span class="compare__label compare__label--a mono">До</span>
+        <span class="compare__label compare__label--b mono">После</span>
+        <div class="compare__handle" id="compareHandle" role="slider" tabindex="0"
+             aria-label="Граница между «до» и «после»" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50 процентов">
+          <span class="compare__grip"><i></i><i></i></span>
+        </div>
+      </div>
+      <p class="compare__spec mono">Спрей «Актив» · 500 мл · pH 11 · 249 ₽</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ЭКРАН 4 · витрина недели ══════════ -->
+<section class="band band--sea" id="vitrina">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow mono">Витрина недели · до 3 августа</p>
+      <h2 class="h2">Четыре флакона,<br>которые разбирают</h2>
+    </header>
+
+    <div class="rack">
+      <article class="prod glass reveal tilt" style="--liq:#6FF3C4; --lvl:52px">
+        <div class="prod__glasswork">
+          <svg class="bottle" viewBox="0 0 120 200" aria-hidden="true"><use href="#bottle"></use></svg>
+        </div>
+        <div class="prod__meta">
+          <h3>Актив</h3>
+          <p>Спрей для кухни. Растворяет пригоревший жир без замачивания.</p>
+          <ul class="spec mono">
+            <li><span>объём</span><b>500 мл</b></li>
+            <li><span>pH</span><b>11,0</b></li>
+            <li><span>расход</span><b>1 нажатие / 10 см²</b></li>
+          </ul>
+          <div class="prod__buy"><span class="price">249 ₽</span><span class="mono prod__old">299 ₽</span></div>
+        </div>
+      </article>
+
+      <article class="prod glass reveal tilt" style="--liq:#45C8FF; --lvl:38px">
+        <div class="prod__glasswork">
+          <svg class="bottle" viewBox="0 0 120 200" aria-hidden="true"><use href="#bottle"></use></svg>
+        </div>
+        <div class="prod__meta">
+          <h3>Кристалл</h3>
+          <p>Гель для посуды. Смывается с трёх секунд, не сушит руки.</p>
+          <ul class="spec mono">
+            <li><span>объём</span><b>1 л</b></li>
+            <li><span>pH</span><b>6,5</b></li>
+            <li><span>хватает</span><b>на 2 месяца</b></li>
+          </ul>
+          <div class="prod__buy"><span class="price">189 ₽</span><span class="mono prod__old">229 ₽</span></div>
+        </div>
+      </article>
+
+      <article class="prod glass reveal tilt" style="--liq:#A98CFF; --lvl:64px">
+        <div class="prod__glasswork">
+          <svg class="bottle" viewBox="0 0 120 200" aria-hidden="true"><use href="#bottle"></use></svg>
+        </div>
+        <div class="prod__meta">
+          <h3>Кипень</h3>
+          <p>Гель для стирки белого. Держит белизну без хлора и запаха.</p>
+          <ul class="spec mono">
+            <li><span>объём</span><b>2,3 л</b></li>
+            <li><span>стирок</span><b>46</b></li>
+            <li><span>температура</span><b>от 30 °C</b></li>
+          </ul>
+          <div class="prod__buy"><span class="price">599 ₽</span><span class="mono prod__old">749 ₽</span></div>
+        </div>
+      </article>
+
+      <article class="prod glass reveal tilt" style="--liq:#FF9CC9; --lvl:28px">
+        <div class="prod__glasswork">
+          <svg class="bottle" viewBox="0 0 120 200" aria-hidden="true"><use href="#bottle"></use></svg>
+        </div>
+        <div class="prod__meta">
+          <h3>Антинакипь</h3>
+          <p>Кислотный концентрат. Снимает известь с крана и стенок чайника.</p>
+          <ul class="spec mono">
+            <li><span>объём</span><b>750 мл</b></li>
+            <li><span>pH</span><b>2,0</b></li>
+            <li><span>разведение</span><b>1:200</b></li>
+          </ul>
+          <div class="prod__buy"><span class="price">329 ₽</span><span class="mono prod__old">399 ₽</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ЭКРАН 5 · шкала pH ══════════ -->
+<section class="band band--shallow" id="ph">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow mono">Шкала pH · 0—14</p>
+      <h2 class="h2">Средство выбирают<br>по кислотности</h2>
+      <p class="head__note">Картинка на этикетке ничего не говорит о том, справится ли средство. Говорит pH. Вот вся навигация по магазину на одной линейке.</p>
+    </header>
+
+    <div class="phscale reveal">
+      <div class="phscale__bar">
+        <span class="phpin" style="--p:14%"><i></i><b class="mono">2,0</b><em>Антинакипь</em></span>
+        <span class="phpin phpin--down" style="--p:46%"><i></i><b class="mono">6,5</b><em>Кристалл</em></span>
+        <span class="phpin" style="--p:78%"><i></i><b class="mono">11,0</b><em>Актив</em></span>
+      </div>
+      <div class="phscale__ticks mono"><span>0</span><span>3</span><span>7</span><span>10</span><span>14</span></div>
+    </div>
+
+    <div class="phcards">
+      <div class="phcard glass reveal">
+        <span class="mono phcard__range">pH 0—6 · кислые</span>
+        <h3>Берут минеральное</h3>
+        <p>Известковый налёт, ржавчина, цементная плёнка после ремонта. Не лить на мрамор и эмаль ванны.</p>
+      </div>
+      <div class="phcard glass reveal">
+        <span class="mono phcard__range">pH 6—8 · нейтральные</span>
+        <h3>Каждый день</h3>
+        <p>Ламинат, крашеное дерево, экраны, детская. Безопасны для рук и не оставляют разводов.</p>
+      </div>
+      <div class="phcard glass reveal">
+        <span class="mono phcard__range">pH 8—14 · щелочные</span>
+        <h3>Берут органику</h3>
+        <p>Жир, нагар, белок, пригоревшее молоко. Работают в перчатках и требуют смывания водой.</p>
+      </div>
+    </div>
+
+    <p class="phnote reveal">Не уверены — принесите фото пятна на кассу. Подберём и напишем дозировку прямо на этикетке.</p>
+  </div>
+</section>
+
+<!-- ══════════ переход: пена ══════════ -->
+<div class="foam" aria-hidden="true">
+  <svg viewBox="0 0 1440 130" preserveAspectRatio="xMidYMid slice">
+    <g fill="var(--porcelain)">
+      <path d="M0,60 C120,110 220,10 360,42 C500,74 560,4 700,30 C840,56 900,116 1040,86 C1180,56 1300,104 1440,66 L1440,130 L0,130 Z"/>
+      <circle class="foam__b" cx="96"   cy="78" r="11"/>
+      <circle class="foam__b" cx="252"  cy="40" r="15"/>
+      <circle class="foam__b" cx="304"  cy="48" r="9"/>
+      <circle class="foam__b" cx="608"  cy="30" r="17"/>
+      <circle class="foam__b" cx="664"  cy="40" r="10"/>
+      <circle class="foam__b" cx="828"  cy="68" r="8"/>
+      <circle class="foam__b" cx="1148" cy="68" r="13"/>
+      <circle class="foam__b" cx="1192" cy="76" r="8"/>
+    </g>
+  </svg>
+</div>
+
+<!-- ══════════ ЭКРАН 6 · магазин ══════════ -->
+<section class="band band--light" id="magazin">
+  <div class="wrap shop">
+    <div class="shop__text reveal">
+      <p class="eyebrow mono">Магазин · Красная, 154</p>
+      <h2 class="h2">От двери до кассы —<br>три шага</h2>
+      <p class="shop__lead">Мы держим один зал и не разводим его на этажи. Всё, что нужно на неделю, помещается в одну корзину и один чек.</p>
+
+      <dl class="info">
+        <div><dt class="mono">Часы</dt><dd>Ежедневно 9:00—21:00, без перерыва</dd></div>
+        <div><dt class="mono">Доставка</dt><dd>По Краснодару за 2 часа, от 1 500 ₽ — бесплатно</dd></div>
+        <div><dt class="mono">Самовывоз</dt><dd>Собираем заказ за 15 минут, храним сутки</dd></div>
+        <div><dt class="mono">Оплата</dt><dd>Карта, СБП, наличные, безнал для юрлиц</dd></div>
+      </dl>
+
+      <div class="shop__cta">
+        <a class="btn btn--dark" href="tel:+78612001540">Позвонить: +7 861 200-15-40</a>
+        <a class="btn btn--outline" href="https://yandex.ru/maps/?text=Краснодар, улица Красная, 154" target="_blank" rel="noopener">Открыть карту</a>
+      </div>
+    </div>
+
+    <figure class="shop__photo reveal">
+      <img src="images/kit.jpg" alt="Разложенные средства и щётки на витрине магазина">
+      <figcaption class="mono">Отдел ухода за обувью и текстилем</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <div class="quotes">
+      <blockquote class="quote reveal">
+        <p>«Пришла с пятном от вина на скатерти, ушла с двумя пробниками. Пятна нет».</p>
+        <footer><b>Ольга К.</b><span class="mono">12.07</span></footer>
+      </blockquote>
+      <blockquote class="quote reveal">
+        <p>«Беру канистру пять литров на семью — выходит втрое дешевле, чем бутылки в сетевом».</p>
+        <footer><b>Артём Д.</b><span class="mono">28.06</span></footer>
+      </blockquote>
+      <blockquote class="quote reveal">
+        <p>«Заказала в 19:40, привезли в 21:10. Кассир ещё и дозировку на бумажке написал».</p>
+        <footer><b>Марина В.</b><span class="mono">03.07</span></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <span class="foot__brand">БЛИК</span>
+    <p class="mono">Краснодар, ул. Красная, 154 · 9:00—21:00 · +7 861 200-15-40</p>
+    <p class="foot__fine">Демонстрационный сайт. Адрес, телефон и цены вымышлены. Фотографии — Pexels.</p>
+  </div>
+</footer>
+
+<!-- общая форма флакона для карточек витрины -->
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="bottle" viewBox="0 0 120 200">
+    <defs>
+      <clipPath id="bottleClip">
+        <path d="M46,6 h28 a7,7 0 0 1 7,7 v15 h-42 v-15 a7,7 0 0 1 7,-7 z"/>
+        <path d="M52,30 h16 c0,11 38,15 38,42 v112 a10,10 0 0 1 -10,10 h-72 a10,10 0 0 1 -10,-10 v-112 c0,-27 38,-31 38,-42 z"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#bottleClip)">
+      <rect x="0" y="0" width="120" height="200" class="b-glass"/>
+      <g class="b-liquid">
+        <path class="b-wave" d="M-40,14 q25,-14 50,0 t50,0 t50,0 t50,0 t50,0 v220 h-250 z"/>
+      </g>
+      <rect x="18" y="0" width="9" height="200" class="b-shine"/>
+      <rect x="92" y="0" width="4" height="200" class="b-shine b-shine--thin"/>
+    </g>
+    <path class="b-edge" d="M46,6 h28 a7,7 0 0 1 7,7 v15 h-42 v-15 a7,7 0 0 1 7,-7 z"/>
+    <path class="b-edge" d="M52,30 h16 c0,11 38,15 38,42 v112 a10,10 0 0 1 -10,10 h-72 a10,10 0 0 1 -10,-10 v-112 c0,-27 38,-31 38,-42 z"/>
+    <rect class="b-label" x="30" y="96" width="60" height="46" rx="6"/>
+  </symbol>
+</svg>
+
+<script src="script.js"></script>
+</body>
+</html>
